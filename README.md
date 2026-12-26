@@ -14,13 +14,9 @@ Zakres projektów obejmuje metody numeryczne stosowane w fizyce, w tym:
 - wyniki symulacji (wykresy, dane wyjściowe),
 - analizy w postaci sprawozdań dla przedstawionych projektów.
 
-## ⚙️ Przykładowe zagadnienia
+## ⚙️ Zagadnienia
 
 - integracja numeryczna równań ruchu,
 - symulacje przepływów i układów wielu cząstek,
 - modele oscylatora harmonicznego 2D,
 - podstawowe problemy mechaniki kwantowej w ujęciu numerycznym.
-
-## 🎯 Cel repozytorium
-
-Celem repozytorium jest praktyczne zastosowanie metod numerycznych w fizyce oraz analiza zachowania układów dynamicznych przy użyciu symulacji komputerowych. Sprawozdania z opisem i analizą wyników są przygotowane w LaTeX i dostępne w formacie PDF.
